@@ -1,0 +1,35 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Harry Potter",
+      "author": "J. K. Rowling",
+      "year": 1997,
+      "category": "Sci-fi",
+      "isAvailable": true,
+      "rating": 2,
+      "coverColor": "#e5a50a"
+    },
+    {
+      "id": "2",
+      "title": "Dűne",
+      "author": "Frank Herbert",
+      "year": 1965,
+      "category": "Sci-fi",
+      "isAvailable": false,
+      "rating": 9,
+      "coverColor": "#eab308"
+    },
+    {
+      "id": "3",
+      "title": "Gyilkosság az Orient expresszen",
+      "author": "Agatha Christie",
+      "year": 1934,
+      "category": "Krimi",
+      "isAvailable": true,
+      "rating": 8,
+      "coverColor": "#ef4444"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
